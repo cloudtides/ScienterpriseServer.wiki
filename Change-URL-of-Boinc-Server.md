@@ -19,7 +19,7 @@ So we need to add permission.
 
 Follow the configuration format of `cosmohome.httpd.conf` at https://github.com/marius311/cosmohome. Rename it as `scienterprise.httpd.conf`, also change variables related to project name in the file.
 
-Copy `config.xml` and `scienterprise.http.conf` into the container by adding the following line in `./images/makeproject/Dockerfile`,
+Copy `config.xml` and `scienterprise.httpd.conf` into the container by adding the following line in `./images/makeproject/Dockerfile`,
 ```
 COPY --chown=1000 config.xml scienterprise.httpd.conf $PROJECT_ROOT/
 ```
