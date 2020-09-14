@@ -29,3 +29,6 @@ To run gromacs process, refer to http://manual.gromacs.org/current/user-guide/md
 mpirun -np 2 -mca btl_tcp_if_include weave -x NCCL_SOCKET_IFNAME=weave --host localhost,worker1 gmx_mpi mdrun -deffnm md_0_1
 ```
 Note the network interface should be specified in the command such as `weave`, `ens33`, etc.
+
+## Enable direct access to Gromacs commands
+With default setting, we need to run `source /usr/local/gromacs/bin/GMXRC` to activate Gromacs commands for a new `ssh` session. To make life easier, add `. /usr/local/gromacs/bin/GMXRC.bash` at the **beginning** of your `mpiuser`'s `~/.bashrc` file.
