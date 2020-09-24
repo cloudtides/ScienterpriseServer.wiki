@@ -2,6 +2,9 @@
 
 **Note: All the installation tutorials in this page are for Gromacs 2020.3 and Ubuntu 18.04**
 
+## Prerequisites
+Make sure `gcc`, `g++` and `cmake` are installed on your machine.
+
 ## Download Package
 Download Gromacs 2020.3 from http://manual.gromacs.org/documentation/2020.3/download.html using `wget`.
 
